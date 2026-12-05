@@ -1,0 +1,11 @@
+.site-header {
+    display: flex;
+    background-color: #6c8d90;
+    justify-content: space-around;
+}
+
+.header-logo {
+  display: block;
+  height: 32px;
+  width: auto;
+}
