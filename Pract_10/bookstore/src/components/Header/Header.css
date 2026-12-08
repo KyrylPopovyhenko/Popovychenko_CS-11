@@ -1,11 +1,24 @@
 .site-header {
-    display: flex;
-    background-color: #6c8d90;
-    justify-content: space-around;
+  display: flex;
+  background-color: var(--accent-bg);
+  justify-content: space-around;
+  align-items: center;
 }
 
 .header-logo {
   display: block;
   height: 32px;
+  padding: 16px 0;
   width: auto;
+}
+
+.header-nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.header-nav a {
+  color: var(--text);
+  text-decoration: none;
+  padding: 0 15px;
 }
