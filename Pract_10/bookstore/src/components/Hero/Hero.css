@@ -1,12 +1,14 @@
 .hero {
   text-align: left;
+  margin-top: 75px;
 
   button {
     background-color: var(--accent-bg);
-    padding: 15px 50px;
+    padding: 28px 73px;
     border: none;
     margin-top: 25px;
-    box-shadow: #bddced 5px 5px;
+    box-shadow: #bddced 10px 10px;
+    font-size: 19px;
   }
 
   button:hover {
@@ -19,21 +21,27 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 50px;
 }
 
 .hero h1 {
   line-height: 100px;
-  font-size: 100px;
-  margin: 15px 100px 15px 0;
+  font-size: 127px;
+  line-height: 120px;
 }
 
 .hero p {
   color: var(--text-h);
+  font-size: 26px;
+  min-width: 500px;
+  line-height: 48px;
+}
+
+.hero h2 {
+  font-size: 32px;
 }
 
 .two-books {
-  width: 600px;
+  width: 903px;
 }
 
 @media (max-width: 1024px) {
