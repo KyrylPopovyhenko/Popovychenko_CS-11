@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Quiet Bloom",
+    "image": "/src/assets/book-1.png",
+    "oldPrice": 50,
+    "price": 24
+  },
+  {
+    "id": 2,
+    "name": "Sea of Light",
+    "image": "/src/assets/book-2.png",
+    "oldPrice": 20,
+    "price": 17
+  },
+  {
+    "id": 3,
+    "name": "Golden Silence",
+    "image": "/src/assets/book-3.png",
+    "oldPrice": 23,
+    "price": 12
+  },
+  {
+    "id": 4,
+    "name": "House of Ferns",
+    "image": "/src/assets/book-4.png",
+    "oldPrice": 25,
+    "price": 19
+  },
+  {
+    "id": 5,
+    "name": "Soft Horizon",
+    "image": "/src/assets/book-5.png",
+    "oldPrice": 25,
+    "price": 20
+  },
+  {
+    "id": 6,
+    "name": "Morning Grass",
+    "image": "/src/assets/book-6.png",
+    "oldPrice": 10,
+    "price": 7
+  }
+]

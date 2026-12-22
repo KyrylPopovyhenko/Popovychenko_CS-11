@@ -1,0 +1,9 @@
+.book-grid .container {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    background-color: white;
+}
+
+.book-grid {
+    background-color: #f6fbfc;
+}

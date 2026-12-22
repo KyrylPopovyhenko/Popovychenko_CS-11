@@ -7,12 +7,12 @@
     padding: 28px 73px;
     border: none;
     margin-top: 25px;
-    box-shadow: #bddced 10px 10px;
+    box-shadow: var(--shadow) 10px 10px;
     font-size: 19px;
   }
 
   button:hover {
-    background-color: #bddced;
+    background-color: var(--shadow);
     cursor: pointer;
   }
 }

@@ -1,0 +1,19 @@
+.book-card {
+    h3 {
+        color: var(--text-h);
+        font-family: var(--heading);
+        font-size: 32px;
+        font-weight: 100;
+    }
+
+    del {color: var(--shadow);}
+    span {color: var(--price);}
+    img {width: 376px;}
+
+    button {
+        display: block;
+        margin: 10px auto;
+        background-color: var(--shadow);
+        border: none;
+    }
+}
