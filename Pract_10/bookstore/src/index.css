@@ -77,3 +77,8 @@ p {
   margin: 0 auto;
   box-sizing: border-box;
 }
+
+.book-info {
+    flex: 1;
+    text-align: left;
+}

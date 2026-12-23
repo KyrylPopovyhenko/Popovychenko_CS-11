@@ -1,0 +1,46 @@
+.book-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-block: 80px;
+
+    .book-info {
+        flex: 1;
+    }
+
+    img {
+        width: 50%;
+    }
+
+    &.reverse {
+        flex-direction: row-reverse;
+    }
+}
+
+.book-info {
+    h1 { 
+        font-size: 81px; 
+        line-height: 1; 
+    }
+
+    p { 
+        font-size: 26px; 
+        line-height: 2; 
+        padding-bottom: 24px;
+    }
+
+    span {font-size: 32px;}
+
+    h3 {
+        font-size: 22px;
+        font-family: var(--heading);
+    }
+
+    h2 {
+        font-size: 34px;
+
+        strong {
+            font-weight: 900;
+        }
+    }
+}

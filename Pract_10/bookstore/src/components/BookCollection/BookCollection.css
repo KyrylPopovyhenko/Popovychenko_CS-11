@@ -8,7 +8,7 @@
 
 .book-grid {
     background-color: #f6fbfc;
-    padding-top: 75px;
+    padding: 75px 0;
 
     h2 {font-size: 32px;}
     h1 {

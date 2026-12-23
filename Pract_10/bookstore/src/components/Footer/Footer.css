@@ -1,0 +1,29 @@
+.footer {
+    background: var(--accent-bg);
+    color: var(--text);
+    padding-block: 40px;
+
+    img {
+        width: 300px;
+        margin-bottom: 30px;
+        filter: brightness(0) invert(1);
+    }
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    text-align: left;
+
+    h3 {
+        font-family: var(--heading);
+        font-size: 24px;
+        margin: 0 0 14px;
+    }
+
+    p {
+        font-size: 18px;
+        line-height: 1.55;
+    }
+}

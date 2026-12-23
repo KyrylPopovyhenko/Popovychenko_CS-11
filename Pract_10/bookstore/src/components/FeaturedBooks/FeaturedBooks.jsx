@@ -15,7 +15,11 @@ export default function FeaturedBooks() {
             </div>
             <div className="container">
                 <BookSection image={book8} reverse>
-                    {/* Второй текстовый блок */}
+                    <h1>Hold Still</h1>
+                    <h3>By Jonah Reeves</h3>
+                    <p>Through short essays and personal observations, Hold Still invites readers to pause, breathe, and become more present. This thoughtful collection is ideal for anyone looking for calm, clarity, and a more intentional approach to daily life.</p>
+                    <h2><strong>Genre:</strong> Essays & Reflections</h2>
+                    <h2><strong>Price:</strong> $26.00</h2>
                 </BookSection>
             </div>
         </>
