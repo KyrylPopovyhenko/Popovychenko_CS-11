@@ -27,6 +27,10 @@
   text-decoration: none;
   padding: 0 25px;
   font-size: 21px;
+
+  &:hover {
+    color: var(--shadow);
+  }
 }
 
 .cart-b {

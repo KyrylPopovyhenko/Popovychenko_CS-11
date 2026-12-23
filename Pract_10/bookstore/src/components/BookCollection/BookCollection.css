@@ -2,8 +2,17 @@
     display: grid;
     grid-template-columns: repeat(3, auto);
     background-color: white;
+    padding-top: 38px;
+    row-gap: 80px;
 }
 
 .book-grid {
     background-color: #f6fbfc;
+    padding-top: 75px;
+
+    h2 {font-size: 32px;}
+    h1 {
+        font-size: 72px;
+        margin: 45px 0 75px;
+    }
 }

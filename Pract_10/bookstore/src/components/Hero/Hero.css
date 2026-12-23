@@ -1,6 +1,7 @@
 .hero {
   text-align: left;
-  margin-top: 75px;
+  margin: 75px 0;
+
 
   button {
     background-color: var(--accent-bg);

@@ -4,16 +4,36 @@
         font-family: var(--heading);
         font-size: 32px;
         font-weight: 100;
+        margin-top: 25px;
     }
 
-    del {color: var(--shadow);}
-    span {color: var(--price);}
+    del {
+        color: #a8d8dc;
+        font-size: 22px;
+    }
+
+    span {
+        color: var(--price);
+        font-size: 27px;
+        font-weight: bolder;
+        margin: 12px;
+    }
+
     img {width: 376px;}
 
     button {
         display: block;
-        margin: 10px auto;
-        background-color: var(--shadow);
+        margin: 35px auto;
+        background-color: #a8d8dc;
         border: none;
+        padding: 15px 36px 12px;
+        color: var(--text-h);
+        font-size: 18px;
+        font-weight: 100;
+    }
+
+    button:hover {
+        background-color: var(--price);
+        color: white;
     }
 }

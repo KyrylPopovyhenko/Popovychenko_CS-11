@@ -5,9 +5,9 @@ function BookCard({ book }) {
     <article className="book-card">
         <img src={book.image} alt={book.name} />
         <h3>{book.name}</h3>
-        <del>${book.oldPrice}</del>
-        <span>${book.price}</span>
-        <button>Add to cart</button>
+        <del>${book.oldPrice.toFixed(2)}</del>
+        <span>${book.price.toFixed(2)}</span>
+        <button>ADD TO CART</button>
     </article>
   )
 }
