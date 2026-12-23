@@ -19,7 +19,11 @@
 .header-nav {
   display: flex;
   justify-content: center;
-  align-items: center;  
+  align-items: center; 
+  
+  .active {
+        color: var(--shadow);
+  }
 }
 
 .header-nav a {
@@ -29,7 +33,7 @@
   font-size: 21px;
 
   &:hover {
-    color: var(--shadow);
+    color: var(--price);
   }
 }
 

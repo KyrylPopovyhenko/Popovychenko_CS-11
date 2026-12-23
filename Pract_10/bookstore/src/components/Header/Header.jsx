@@ -11,7 +11,7 @@ export default function Header() {
         </a>
 
         <nav className="header-nav" aria-label="Main navigation">
-          <a href="#home">HOME</a>
+          <a href="#home" className="active">HOME</a>
           <a href="#about">ABOUT</a>
           <a href="#contact">CONTACT</a>
           <a href="#page1">PAGE 1</a>
