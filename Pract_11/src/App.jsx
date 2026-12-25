@@ -1,3 +1,13 @@
+import { useState } from "react"
+
 export default function App() {
-    return <></>
+    const [isFormOpen, setFormOpen] = useState(false)
+
+    function openForm() {
+        setFormOpen(true)
+    }
+
+    return <>
+    {isFormOpen && <TimerForm />}
+    </>
 }
