@@ -1,5 +1,3 @@
-<Header onOpen={openForm} />
-
 export default function Header({ onOpen }) {
     return (
         <header>

@@ -1,5 +1,5 @@
 import { useState } from "react"
-import Header from "../components/Header/Header.jsx"
+import Header from "./components/Header/Header.jsx"
 
 export default function App() {
     const [isFormOpen, setFormOpen] = useState(false)
@@ -13,7 +13,8 @@ export default function App() {
     }
 
     return <>
-    <Header />
+    <Header onOpen={openForm} />
     {isFormOpen && <TimerForm />}
+    <TimerForm onClose={closeForm} />
     </>
 }
