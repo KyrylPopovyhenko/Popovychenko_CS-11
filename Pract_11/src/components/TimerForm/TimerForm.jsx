@@ -8,10 +8,6 @@ export default function TimerForm({ onClose }) {
             <button type="button" onClick={onClose}>
                 Cancel
             </button>
-
-            <button type="button" onClick={``}>
-                Add
-            </button>
         </form>
     )
 }
