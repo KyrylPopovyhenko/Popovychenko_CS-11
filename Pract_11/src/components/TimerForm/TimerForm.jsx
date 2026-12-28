@@ -1,4 +1,4 @@
-export default function TimerForm({ onClose }) {
+export default function TimerForm({ onClose, onAdd }) {
     return (
         <form>
             <h2>New Timer</h2>
@@ -7,6 +7,10 @@ export default function TimerForm({ onClose }) {
 
             <button type="button" onClick={onClose}>
                 Cancel
+            </button>
+            
+            <button type="button" onClick={onAdd}>
+                Add
             </button>
         </form>
     )
