@@ -4,9 +4,10 @@ export default function TimerForm({ onClose, onAdd}) {
     const [title, setTitle] = useState("")
     const [duration, setDuration] = useState("")
     
-    function handleAdd() {
+    function handleAdd(e) {
+        e.preventDefault()
         const newTimer = {
-            title: title,
+            title,
             duration: Number(duration)
         }
 
@@ -14,7 +15,7 @@ export default function TimerForm({ onClose, onAdd}) {
     }
     
     return (
-        <form>
+        <form onSubmit={handleAdd}>
             <h2>New Timer</h2>
 
             <input
@@ -24,9 +25,13 @@ export default function TimerForm({ onClose, onAdd}) {
                 onChange={e => setTitle(e.target.value)}
             />
 
-            <input 
+            <input
+                type="number"
                 placeholder="Duration"
-                type="text" 
+                min={1}
+                max={3600}
+                step={1}
+                required
                 value={duration}
                 onChange={e => setDuration(e.target.value)}
             />
@@ -35,9 +40,7 @@ export default function TimerForm({ onClose, onAdd}) {
                 Cancel
             </button>
             
-            <button type="button" onClick={handleAdd}>
-                Add
-            </button>
+            <button type="submit">Add</button>
         </form>
     )
 }
