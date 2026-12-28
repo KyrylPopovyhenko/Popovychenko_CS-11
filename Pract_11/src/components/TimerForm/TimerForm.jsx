@@ -8,9 +8,11 @@ export default function TimerForm({ onClose, onAdd}) {
     const [minutes, setMinutes] = useState(0)
     const [seconds, setSeconds] = useState(0)
     
+    const duration = hours * 3600 + minutes * 60 + seconds
+
     function handleAdd(e) {
         e.preventDefault()
-        const duration = hours * 3600 + minutes * 60 + seconds
+        
         const newTimer = {
             title,
             duration: Number(duration),

@@ -6,6 +6,8 @@ export default function App() {
     const [isFormOpen, setFormOpen] = useState(false)
     const [timers, setTimers] = useState([])
 
+    const sortedTimers = timers.toSorted((a, b) => a.remaining - b.remaining)
+
     function openForm() {
         setFormOpen(true)
     }
@@ -24,5 +26,13 @@ export default function App() {
     {isFormOpen && (
         <TimerForm onClose={closeForm} onAdd={addTimer} />
     )}
+    <main>
+        {sortedTimers.map(timer => (
+            <article key={timer.id}>
+                <h2>{timer.title}</h2>
+                <p>{timer.remaining} сек.</p>
+            </article>
+        ))}
+    </main>
     </>
 }
