@@ -4,7 +4,6 @@ import TimerForm from "./components/TimerForm/TimerForm.jsx"
 
 export default function App() {
     const [isFormOpen, setFormOpen] = useState(false)
-    const [isRunning, setRunning] = useState(true)
     const [timers, setTimers] = useState([])
 
     function openForm() {
@@ -15,14 +14,6 @@ export default function App() {
         setFormOpen(false)
     }
 
-    function runTimer() {
-        setRunning(true)
-    }
-
-    function stopTimer() {
-        setRunning(false)
-    }
-
     function addTimer(newTimer) {
         setTimers(prev => [...prev, newTimer])
         closeForm()
@@ -31,7 +22,7 @@ export default function App() {
     return <>
     <Header onOpen={openForm} />
     {isFormOpen && (
-        <TimerForm onClose={closeForm} onAdd={addTimer} onRun={runTimer} onStop={stopTimer} />
+        <TimerForm onClose={closeForm} onAdd={addTimer} />
     )}
     </>
 }
