@@ -5,8 +5,6 @@ export default function TimerForm({ onClose, onAdd}) {
     const [title, setTitle] = useState("")
     const [duration, setDuration] = useState("")
 
-    const minutesList = Array.from({ length: 60 }, (_, i) => i)
-
     const [hours, setHours] = useState(0)
     const [minutes, setMinutes] = useState(0)
     const [seconds, setSeconds] = useState(0)
