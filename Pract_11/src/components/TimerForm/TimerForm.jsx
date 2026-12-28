@@ -3,7 +3,6 @@ import TimePicker from "../TimePicker/TimePicker"
 
 export default function TimerForm({ onClose, onAdd}) {
     const [title, setTitle] = useState("")
-    const [duration, setDuration] = useState("")
 
     const [hours, setHours] = useState(0)
     const [minutes, setMinutes] = useState(0)
@@ -11,12 +10,22 @@ export default function TimerForm({ onClose, onAdd}) {
     
     function handleAdd(e) {
         e.preventDefault()
+        const duration = hours * 3600 + minutes * 60 + seconds
         const newTimer = {
             title,
-            duration: Number(duration)
+            duration: Number(duration),
+            id: crypto.randomUUID(),
+            remaining: duration,
+            isRunning: true
+        }
+
+        if (!title.trim()) {
+            alert("Title cannot be empty")
+            return
         }
 
         onAdd(newTimer)
+        console.log(newTimer)
     }
     
     return (
@@ -40,7 +49,9 @@ export default function TimerForm({ onClose, onAdd}) {
                 Cancel
             </button>
             
-            <button type="submit">Add</button>
+            <button type="submit" disabled={!title.trim() || duration === 0}>
+                Add
+            </button>
         </form>
     )
 }
