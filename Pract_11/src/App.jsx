@@ -33,6 +33,16 @@ export default function App() {
         }
     }
 
+    function formatTime(totalSeconds) {
+        const m = Math.floor(totalSeconds / 60) % 60
+        const s = totalSeconds % 60
+        const h = Math.floor(totalSeconds / 3600)
+
+        return [h, m, s]
+        .map(n => String(n).padStart(2, "0"))
+        .join(":")
+    }
+
     useEffect(() => {
 
         const update = setInterval(() => {
@@ -52,7 +62,7 @@ export default function App() {
         {sortedTimers.map(timer => (
             <article key={timer.id}>
                 <h2>{timer.title}</h2>
-                <p>{timer.remaining} сек.</p>
+                <p>{formatTime(timer.remaining)}</p>
             </article>
         ))}
     </main>
