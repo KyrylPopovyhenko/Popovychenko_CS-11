@@ -54,6 +54,10 @@ export default function App() {
         }))
     }
 
+    function deleteTimer(id) {
+        setTimers(prev => prev.filter(timer => timer.id !== id))
+    }
+
     useEffect(() => {
 
         const update = setInterval(() => {
@@ -75,6 +79,7 @@ export default function App() {
                 <h2>{timer.title}</h2>
                 <p>{formatTime(timer.remaining)}</p>
                 <button type="button" disabled={timer.remaining === 0} onClick={() => toggleTimer(timer.id)}>{timer.isRunning ? "Pause" : "Resume"}</button>
+                <button type="button" onClick={() => deleteTimer(timer.id)}>Delete</button>
             </article>
         ))}
     </main>
