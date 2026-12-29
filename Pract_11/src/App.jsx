@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import Header from "./components/Header/Header.jsx"
 import TimerForm from "./components/TimerForm/TimerForm.jsx"
 
@@ -21,6 +21,28 @@ export default function App() {
         closeForm()
     }
 
+    function tick(timer) {
+        if (!timer.isRunning) return timer
+
+        const time = Math.max(0, timer.remaining - 1)
+        
+        return {
+            ...timer,
+            remaining: time,
+            isRunning: time > 0
+        }
+    }
+
+    useEffect(() => {
+
+        const update = setInterval(() => {
+            setTimers(prev => prev.map(tick))
+        }, 1000)
+
+        return () => clearInterval(update)
+
+    }, [])
+    
     return <>
     <Header onOpen={openForm} />
     {isFormOpen && (
