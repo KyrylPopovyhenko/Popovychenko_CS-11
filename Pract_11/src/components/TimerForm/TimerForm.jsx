@@ -15,7 +15,7 @@ export default function TimerForm({ onClose, onAdd}) {
         
         const newTimer = {
             title,
-            duration: Number(duration),
+            duration,
             id: crypto.randomUUID(),
             remaining: duration,
             isRunning: true
@@ -27,7 +27,6 @@ export default function TimerForm({ onClose, onAdd}) {
         }
 
         onAdd(newTimer)
-        console.log(newTimer)
     }
     
     return (
