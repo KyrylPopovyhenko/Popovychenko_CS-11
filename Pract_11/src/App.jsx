@@ -80,6 +80,7 @@ export default function App() {
                 <p>{formatTime(timer.remaining)}</p>
                 <button type="button" disabled={timer.remaining === 0} onClick={() => toggleTimer(timer.id)}>{timer.isRunning ? "Pause" : "Resume"}</button>
                 <button type="button" onClick={() => deleteTimer(timer.id)}>Delete</button>
+                <progress value={timer.duration - timer.remaining} max={timer.duration}></progress>
             </article>
         ))}
     </main>
