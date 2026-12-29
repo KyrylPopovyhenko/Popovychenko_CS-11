@@ -74,7 +74,7 @@ export default function App() {
             <article key={timer.id}>
                 <h2>{timer.title}</h2>
                 <p>{formatTime(timer.remaining)}</p>
-                <button type="button" disabled={timer.remaining === 0} onClick={() => toggleTimer(timer.id)}>{timer.isRunning ? "Pause" : "Start"}</button>
+                <button type="button" disabled={timer.remaining === 0} onClick={() => toggleTimer(timer.id)}>{timer.isRunning ? "Pause" : "Resume"}</button>
             </article>
         ))}
     </main>
