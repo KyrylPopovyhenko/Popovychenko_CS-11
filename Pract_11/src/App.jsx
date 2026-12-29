@@ -43,6 +43,17 @@ export default function App() {
         .join(":")
     }
 
+    function toggleTimer(id) {
+        setTimers(prev => prev.map(timer => {
+            if (timer.id !== id || timer.remaining === 0) return timer
+
+            return {
+                ...timer,
+                isRunning: !timer.isRunning
+            }
+        }))
+    }
+
     useEffect(() => {
 
         const update = setInterval(() => {
@@ -63,6 +74,7 @@ export default function App() {
             <article key={timer.id}>
                 <h2>{timer.title}</h2>
                 <p>{formatTime(timer.remaining)}</p>
+                <button type="button" disabled={timer.remaining === 0} onClick={() => toggleTimer(timer.id)}>{timer.isRunning ? "Pause" : "Start"}</button>
             </article>
         ))}
     </main>
