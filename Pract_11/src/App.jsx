@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react"
 import Header from "./components/Header/Header.jsx"
 import TimerForm from "./components/TimerForm/TimerForm.jsx"
+import Timer from "./components/Timer/Timer.jsx"
 
 export default function App() {
     const [isFormOpen, setFormOpen] = useState(false)
@@ -31,16 +32,6 @@ export default function App() {
             remaining: time,
             isRunning: time > 0
         }
-    }
-
-    function formatTime(totalSeconds) {
-        const m = Math.floor(totalSeconds / 60) % 60
-        const s = totalSeconds % 60
-        const h = Math.floor(totalSeconds / 3600)
-
-        return [h, m, s]
-        .map(n => String(n).padStart(2, "0"))
-        .join(":")
     }
 
     function toggleTimer(id) {
@@ -75,13 +66,7 @@ export default function App() {
     )}
     <main>
         {sortedTimers.map(timer => (
-            <article key={timer.id}>
-                <h2>{timer.title}</h2>
-                <p>{formatTime(timer.remaining)}</p>
-                <button type="button" disabled={timer.remaining === 0} onClick={() => toggleTimer(timer.id)}>{timer.isRunning ? "Pause" : "Resume"}</button>
-                <button type="button" onClick={() => deleteTimer(timer.id)}>Delete</button>
-                <progress value={timer.duration - timer.remaining} max={timer.duration}></progress>
-            </article>
+            <Timer onToggle={toggleTimer} onDelete={deleteTimer} timer={timer} key={timer.id}/>
         ))}
     </main>
     </>
