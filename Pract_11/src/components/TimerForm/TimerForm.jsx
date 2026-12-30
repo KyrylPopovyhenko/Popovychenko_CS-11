@@ -1,5 +1,6 @@
 import { useState } from "react"
 import TimePicker from "../TimePicker/TimePicker"
+import "./TimerForm.css"
 
 export default function TimerForm({ onClose, onAdd}) {
     const [title, setTitle] = useState("")

@@ -1,16 +1,16 @@
 import "./Timer.css";
 
+function formatTime(totalSeconds) {
+    const m = Math.floor(totalSeconds / 60) % 60
+    const s = totalSeconds % 60
+    const h = Math.floor(totalSeconds / 3600)
+
+    return [h, m, s]
+    .map(n => String(n).padStart(2, "0"))
+    .join(":")
+}
+
 export default function Timer({ onToggle, onDelete, timer }) {
-
-    function formatTime(totalSeconds) {
-        const m = Math.floor(totalSeconds / 60) % 60
-        const s = totalSeconds % 60
-        const h = Math.floor(totalSeconds / 3600)
-
-        return [h, m, s]
-        .map(n => String(n).padStart(2, "0"))
-        .join(":")
-    }
 
     return (
         <article>
