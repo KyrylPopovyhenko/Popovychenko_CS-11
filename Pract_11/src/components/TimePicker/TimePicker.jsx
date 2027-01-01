@@ -1,3 +1,5 @@
+import "./TimePicker.css"
+
 export default function TimePicker({ label, max, value, onChange }) {
     return (
         <div>

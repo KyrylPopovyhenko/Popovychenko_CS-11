@@ -1,0 +1,33 @@
+:root {
+    --accent: #00796f;
+    --border: #dcdcdc;
+}
+
+body {
+    max-width: 720px;
+    margin: 32px auto;
+    padding: 0 16px;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+h1, h2, p { margin: 0; }
+h2 { font-size: 18px; }
+
+button, input, select {
+    font: inherit;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    background: var(--accent);
+    color: white;
+    cursor: pointer;
+}
+
+button:hover { filter: brightness(0.95); }
+button:disabled { opacity: 0.5; cursor: default; }

@@ -1,3 +1,4 @@
+import "./App.css"
 import { useState, useEffect } from "react"
 import Header from "./components/Header/Header.jsx"
 import TimerForm from "./components/TimerForm/TimerForm.jsx"

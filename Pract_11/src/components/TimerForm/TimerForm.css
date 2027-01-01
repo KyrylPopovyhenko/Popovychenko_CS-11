@@ -1,0 +1,17 @@
+form {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+form h2, form input {
+    grid-column: 1 / -1;
+}
+
+form button[type="button"] {
+    grid-column: 2;
+    background: #eee;
+    color: #333;
+}

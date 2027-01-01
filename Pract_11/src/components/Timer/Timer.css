@@ -1,0 +1,32 @@
+article {
+    display: grid;
+    grid-template-columns: 1fr 96px 96px;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+article h2, progress {
+    grid-column: 1 / -1;
+}
+
+article p {
+    font-size: 36px;
+    font-variant-numeric: tabular-nums;
+}
+
+article button:last-of-type {
+    background: #eee;
+    color: #a22;
+}
+
+progress {
+    width: 100%;
+    height: 12px;
+    accent-color: var(--accent);
+}
+
+@media (max-width: 440px) {
+    article { grid-template-columns: 1fr 1fr; }
+    article p { grid-column: 1 / -1; }
+}
