@@ -61,14 +61,14 @@ export default function App() {
     }, [])
     
     return <>
-    <Header onOpen={openForm} />
-    {isFormOpen && (
-        <TimerForm onClose={closeForm} onAdd={addTimer} />
-    )}
-    <main>
-        {sortedTimers.map(timer => (
-            <Timer onToggle={toggleTimer} onDelete={deleteTimer} timer={timer} key={timer.id}/>
-        ))}
-    </main>
+        <Header onOpen={openForm} />
+        {isFormOpen && (
+            <TimerForm onClose={closeForm} onAdd={addTimer} />
+        )}
+        <main>
+            {sortedTimers.map(timer => (
+                <Timer onToggle={toggleTimer} onDelete={deleteTimer} timer={timer} key={timer.id}/>
+            ))}
+        </main>
     </>
 }
